@@ -1,0 +1,55 @@
+# Vivado / Xilinx generated
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdf
+*.str
+vivado*.backup.jou
+vivado*.backup.log
+webtalk*.jou
+webtalk*.log
+
+# SDK / Vitis (regenerable desde Export Hardware)
+*.sdk/
+.metadata/
+RemoteSystemsTempFiles/
+
+# Local export / bitstreams (regenerar en cada máquina)
+export_hw/
+*.bit
+*.ltx
+*.hdf
+*.sysdef
+
+# Vivado crash / journal noise
+nohup.out
+*.vds
+
+# Editor / OS
+*~
+*.swp
+.DS_Store
+
+# Block design (system) — solo versionar system.bd + hw_handoff + ui (+ bxml/ooc si aplica).
+# Tras clonar: Generate Output Products en system.bd.
+tp_final.srcs/sources_1/bd/system/ip/
+tp_final.srcs/sources_1/bd/system/ipshared/
+tp_final.srcs/sources_1/bd/system/sim/
+tp_final.srcs/sources_1/bd/system/synth/
+tp_final.srcs/sources_1/bd/system/hdl/
+
+tp_final.srcs/sources_1/bd/system/**/*.dcp
+tp_final.srcs/sources_1/bd/system/**/*_stub.v
+tp_final.srcs/sources_1/bd/system/**/*_stub.vhdl
+tp_final.srcs/sources_1/bd/system/**/*_sim_netlist.v
+tp_final.srcs/sources_1/bd/system/**/*_sim_netlist.vhdl
+tp_final.srcs/sources_1/bd/system/**/*.hwdef
+tp_final.srcs/sources_1/bd/system/**/libremoteport.*
+tp_final.srcs/sources_1/bd/system/**/libps7.*
