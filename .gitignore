@@ -36,6 +36,7 @@ nohup.out
 *~
 *.swp
 .DS_Store
+.idea/
 
 # Block design (system) — solo versionar system.bd + hw_handoff + ui (+ bxml/ooc si aplica).
 # Tras clonar: Generate Output Products en system.bd.
